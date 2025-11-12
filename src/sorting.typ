@@ -1,5 +1,5 @@
-#import "/src/vector.typ"
-#import "/src/util.typ"
+#import "./vector.typ"
+#import "./util.typ"
 
 /// Sort list of points by distance to a
 /// reference point.

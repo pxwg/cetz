@@ -1,5 +1,5 @@
-#import "/src/lib.typ" as cetz
-#import "/tests/helper.typ": *
+#import "../src/lib.typ" as cetz
+#import "../helper.typ": *
 #set page(width: auto, height: auto)
 
 // Positive direction

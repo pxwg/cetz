@@ -1,5 +1,5 @@
-#import "/src/lib.typ": *
-#import "/tests/helper.typ": *
+#import "../src/lib.typ": *
+#import "../helper.typ": *
 
 #test-case({
   import draw: *

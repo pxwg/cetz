@@ -1,10 +1,10 @@
 #import "grouping.typ": group, get-ctx, set-ctx, scope
 #import "transformations.typ": set-transform
-#import "/src/process.typ"
-#import "/src/matrix.typ"
-#import "/src/drawable.typ"
-#import "/src/util.typ"
-#import "/src/polygon.typ"
+#import "../process.typ"
+#import "../matrix.typ"
+#import "../drawable.typ"
+#import "../util.typ"
+#import "../polygon.typ"
 
 // Get an orthographic view matrix for 3 angles
 #let ortho-matrix(x, y, z) = matrix.mul-mat(

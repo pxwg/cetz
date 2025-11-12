@@ -1,9 +1,9 @@
-#import "/src/styles.typ"
-#import "/src/vector.typ"
-#import "/src/util.typ"
-#import "/src/coordinate.typ"
-#import "/src/anchor.typ" as anchor_
-#import "/src/draw.typ"
+#import "../styles.typ"
+#import "../vector.typ"
+#import "../util.typ"
+#import "../coordinate.typ"
+#import "../anchor.typ" as anchor_
+#import "../draw.typ"
 
 // Angle default-style
 #let default-style = (

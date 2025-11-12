@@ -1,6 +1,6 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
-#import "/tests/helper.typ": *
+#import "../src/lib.typ": *
+#import "../helper.typ": *
 
 #test-case({
   decorations.brace((-1,0), (1,0), stroke: blue, amplitude: 1, thickness: 50%, pointiness: 25%, outer-thickness: .1)

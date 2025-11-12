@@ -1,6 +1,6 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
-#import "/src/bezier.typ": cubic-shorten, cubic-point, cubic-arclen
+#import "../src/lib.typ": *
+#import "../src/bezier.typ": cubic-shorten, cubic-point, cubic-arclen
 
 #let test(d, curve: ((0,0), (3,0), (1,2), (2,-8))) = {
   import draw: *

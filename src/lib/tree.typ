@@ -1,14 +1,14 @@
 // CeTZ Library for Layouting Tree-Nodes
-#import "/src/util.typ"
-#import "/src/draw.typ"
-#import "/src/coordinate.typ"
-#import "/src/vector.typ"
-#import "/src/matrix.typ"
-#import "/src/process.typ"
-#import "/src/anchor.typ" as anchor_
-#import "/src/aabb.typ"
-#import "/src/drawable.typ"
-#import "/src/matrix.typ"
+#import "../util.typ"
+#import "../draw.typ"
+#import "../coordinate.typ"
+#import "../vector.typ"
+#import "../matrix.typ"
+#import "../process.typ"
+#import "../anchor.typ" as anchor_
+#import "../aabb.typ"
+#import "../drawable.typ"
+#import "../matrix.typ"
 
 #let cetz-core = plugin("../../cetz-core/cetz_core.wasm")
 

@@ -1,5 +1,5 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
+#import "../src/lib.typ": *
 
 #let cross(pos: (0,0)) = {
   draw.line((rel: (-.2,0), to: pos),

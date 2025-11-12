@@ -1,5 +1,5 @@
-#import "/src/util.typ"
-#import "/src/styles.typ"
+#import "../util.typ"
+#import "../styles.typ"
 
 /// Set current style
 ///
