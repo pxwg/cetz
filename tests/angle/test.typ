@@ -1,6 +1,6 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
-#import "/tests/helper.typ": *
+#import "../src/lib.typ": *
+#import "../helper.typ": *
 
 #let angles = range(0, 360, step: 36).map(v => v * 1deg)
 

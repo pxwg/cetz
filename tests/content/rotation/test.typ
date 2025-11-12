@@ -1,6 +1,6 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
-#import "/tests/helper.typ": *
+#import "../src/lib.typ": *
+#import "../helper.typ": *
 
 // Test aabb
 #for angle in (0deg, 30deg, -30deg, 45deg, -45deg, 90deg, -90deg) {

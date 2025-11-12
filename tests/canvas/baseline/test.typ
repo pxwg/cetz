@@ -1,5 +1,5 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
+#import "../src/lib.typ": *
 
 This is an example #canvas(baseline: "text.base", stroke: red, {
   import draw: *

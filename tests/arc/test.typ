@@ -1,6 +1,5 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
-#import "/tests/helper.typ": *
+#import "../src/lib.typ": *
 
 #test-case({
   import draw: *

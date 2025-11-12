@@ -1,4 +1,4 @@
-#import "/src/lib.typ" as cetz
+#import "../src/lib.typ" as cetz
 
 /// Draw a point + label
 #let point(pt, name) = {

@@ -1,12 +1,12 @@
 // Library for drawing springs
-#import "/src/draw.typ"
-#import "/src/styles.typ"
-#import "/src/coordinate.typ"
-#import "/src/vector.typ"
-#import "/src/process.typ"
-#import "/src/path-util.typ"
-#import "/src/util.typ"
-#import "/src/bezier.typ"
+#import "../../draw.typ"
+#import "../../styles.typ"
+#import "../../coordinate.typ"
+#import "../../vector.typ"
+#import "../../process.typ"
+#import "../../path-util.typ"
+#import "../../util.typ"
+#import "../../bezier.typ"
 
 #let default-style = (
   /// Number of segments

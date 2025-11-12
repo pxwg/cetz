@@ -1,4 +1,4 @@
-#import "/src/vector.typ"
+#import "vector.typ"
 
 /// Returns a list of polygon points from
 /// a list of segments.
@@ -9,7 +9,7 @@
 /// - samples (int): Number of samples
 /// -> array
 #let from-subpath(subpath, samples: 10) = {
-  import "/src/bezier.typ": cubic-point
+  import "bezier.typ": cubic-point
   let (origin, _, segments) = subpath
 
   let poly = (origin,)

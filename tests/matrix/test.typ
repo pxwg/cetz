@@ -1,5 +1,5 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": matrix
+#import "../src/lib.typ": matrix
 
 #{
   let m = (

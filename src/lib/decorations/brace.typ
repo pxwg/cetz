@@ -1,9 +1,9 @@
-#import "/src/vector.typ"
-#import "/src/matrix.typ"
-#import "/src/util.typ"
-#import "/src/draw.typ"
-#import "/src/coordinate.typ"
-#import "/src/styles.typ"
+#import "../../vector.typ"
+#import "../../matrix.typ"
+#import "../../util.typ"
+#import "../../draw.typ"
+#import "../../coordinate.typ"
+#import "../../styles.typ"
 
 
 #let brace-default-style = (

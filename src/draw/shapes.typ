@@ -13,6 +13,24 @@
 #import "/src/mark-shapes.typ" as mark-shapes_
 #import "/src/polygon.typ" as polygon_
 #import "/src/aabb.typ"
+#let typst-angle = angle
+#let typst-rotate = rotate
+
+#import "../coordinate.typ"
+#import "../drawable.typ"
+#import "../styles.typ"
+#import "../path-util.typ"
+#import "../util.typ"
+#import "../vector.typ"
+#import "../matrix.typ"
+#import "../process.typ"
+#import "../bezier.typ" as bezier_
+#import "../hobby.typ" as hobby_
+#import "../anchor.typ" as anchor_
+#import "../mark.typ" as mark_
+#import "../mark-shapes.typ" as mark-shapes_
+#import "../polygon.typ" as polygon_
+#import "../aabb.typ"
 
 #import "transformations.typ": *
 #import "styling.typ": *

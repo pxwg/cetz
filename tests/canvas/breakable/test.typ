@@ -1,5 +1,5 @@
 #set page(width: auto, height: 3cm)
-#import "/src/lib.typ": *
+#import "../src/lib.typ": *
 
 #lorem(5)
 #canvas({

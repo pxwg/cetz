@@ -1,5 +1,5 @@
 #set page(width: auto, height: auto)
-#import "/src/lib.typ": *
+#import "../src/lib.typ": *
 
 #for w in range(1, 10) {
   let w = w / 10
