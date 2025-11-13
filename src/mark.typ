@@ -183,7 +183,7 @@
   ctx.nodes = (:)
   ctx.transform = matrix.ident(4)
 
-  import "/src/draw.typ"
+  import "./draw.typ"
   let body = draw.group({
     draw.set-style(
       stroke: util.resolve-stroke(style.at("stroke", default: none)),

@@ -48,7 +48,7 @@
     0
   }
 
-  import "/src/draw.typ": anchor
+  import "./draw.typ": anchor
   anchor("tip", vector.add(tip, vector.scale(dir, thickness)))
   anchor("base", vector.sub(base, vector.scale(dir, thickness)))
 }
@@ -61,7 +61,7 @@
   let dist = vector.dist(tip, base)
   let thickness = calc.min(style.at("canvas-thickness", default: 0), dist) / 2
 
-  import "/src/draw.typ": anchor
+  import "./draw.typ": anchor
   if style.reverse {
     // Since tip and base are now "swapped", we add the stroke thickness to the triangle
     // base. To get smooth looking connections between the triangle tip and a connecting line,
@@ -78,7 +78,7 @@
   if base == tip { base = vector.add(tip, (1e-8, 0, 0)) }
   let dir = vector.norm(vector.sub(tip, base))
 
-  import "/src/draw.typ": anchor
+  import "./draw.typ": anchor
 
   let tip-style = style
   tip-style.length = style.length * (ratio / 100%)
@@ -99,7 +99,7 @@
 // (style) => (<elements..>)
 #let marks = (
   triangle: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     if style.harpoon {
       line((0,0), (style.length, 0), (style.length, style.width / 2), close: true)
@@ -111,7 +111,7 @@
   },
   // A mark in the shape of an arrow tip.
   stealth: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w, i) = (style.length, style.width, style.inset)
 
@@ -124,7 +124,7 @@
     create-triangle-tip-and-base-anchor(style, (0, 0), (l - i, 0))
   },
   curved-stealth: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w, i) = (style.length, style.width, style.inset)
 
@@ -154,7 +154,7 @@
     create-triangle-tip-and-base-anchor(style, (0, 0), (l - i + thickness / 2, 0))
   },
   bar: (style) => {
-    import "/src/draw.typ": line, anchor
+    import "./draw.typ": line, anchor
 
     let w = style.width
 
@@ -169,7 +169,7 @@
     anchor("center", (0, 0))
   },
   ellipse: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let r = (style.length / 2, style.width / 2)
 
@@ -182,7 +182,7 @@
     create-tip-and-base-anchor(style, (r.at(0), 0), (-r.at(0), 0), respect-stroke-thickness: true)
   },
   circle: (style) => {
-    import "/src/draw.typ": arc, circle
+    import "./draw.typ": arc, circle
 
     let r = calc.min(style.length, style.width) / 2
 
@@ -195,7 +195,7 @@
     create-tip-and-base-anchor(style, (r, 0), (-r, 0), respect-stroke-thickness: true)
   },
   bracket: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w, i) = (style.length, style.width, style.inset)
 
@@ -208,7 +208,7 @@
     create-tip-and-base-anchor(style, (0, 0), (0, 0), respect-stroke-thickness: true)
   },
   diamond: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 
@@ -221,7 +221,7 @@
     create-diamond-tip-and-base-anchor(style, (0, 0), (l, 0))
   },
   rect: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 
@@ -234,7 +234,7 @@
     create-tip-and-base-anchor(style, (0, 0), (-l, 0), respect-stroke-thickness: true)
   },
   hook: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let r = calc.min(style.length, style.width / 2) / 2
     let (l, i) = (style.length, style.inset)
@@ -252,7 +252,7 @@
   },
   // An unfilled mark in the shape of an angle bracket (>).
   straight: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 
@@ -269,7 +269,7 @@
     }
   },
   barbed: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let style = style
     style.stroke.join = "round"
@@ -290,7 +290,7 @@
     create-tip-and-base-anchor(style, (-offset, 0), (2 * offset, 0))
   },
   plus: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 
@@ -300,7 +300,7 @@
     create-tip-and-base-anchor(style, (0, 0), (0, 0))
   },
   x: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 
@@ -310,7 +310,7 @@
     create-tip-and-base-anchor(style, (0, 0), (0, 0))
   },
   star: (style) => {
-    import "/src/draw.typ": *
+    import "./draw.typ": *
 
     let (l, w) = (style.length, style.width)
 

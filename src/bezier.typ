@@ -222,7 +222,7 @@
   let (ex, ey, ez) = e
   let (bx, by, bz) = B
 
-  import "/src/util.typ": calculate-circle-center-3pt
+  import "./util.typ": calculate-circle-center-3pt
   let (cx, cy, cz) = calculate-circle-center-3pt(s, B, e)
   let tangent = (
     (bx - (by - cy), by + (bx - cx), bz),

@@ -48,7 +48,7 @@
 /// - ray (bool): When `true`, intersections will be found for the whole line instead of inbetween the given points.
 /// -> array
 #let line-cubic(la, lb, s, e, c1, c2) = {
-  import "/src/bezier.typ": line-cubic-intersections as line-cubic
+  import "./bezier.typ": line-cubic-intersections as line-cubic
   return line-cubic(la, lb, s, e, c1, c2)
 }
 

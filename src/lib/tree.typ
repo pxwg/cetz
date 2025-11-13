@@ -33,7 +33,7 @@
     node.content
   }
 
-  draw.content((0,0), text)
+  draw.content((0, 0), text)
 }
 
 
@@ -45,14 +45,21 @@
       children: node.children.map(x => just-heights-and-weights(x)),
     )
   }
-  let encoded = cbor.encode((just-heights-and-weights(node), float(grow), float(spread)))
+  let encoded = cbor.encode((
+    just-heights-and-weights(node),
+    float(grow),
+    float(spread),
+  ))
   let positions = cbor(cetz-core.layout_tree_func(encoded))
 
   let weave-together(node, positions) = {
     node.x = positions.x
     node.y = positions.y
 
-    node.children = node.children.zip(positions.children).map(x => weave-together(x.first(), x.last()))
+    node.children = node
+      .children
+      .zip(positions.children)
+      .map(x => weave-together(x.first(), x.last()))
     return node
   }
 
@@ -118,7 +125,10 @@
       let children = ()
       let content = none
       if type(tree) == array {
-        children = tree.slice(1).enumerate().map(((n, c)) => build-node(c, depth: depth + 1, sibling: n))
+        children = tree
+          .slice(1)
+          .enumerate()
+          .map(((n, c)) => build-node(c, depth: depth + 1, sibling: n))
         content = tree.at(0)
       } else {
         content = tree
@@ -191,12 +201,11 @@
       node.element = {
         draw.anchor(node.name, node-position(node))
         draw.group(name: node.group-name, ctx => {
-            let (x, y) = node-position(node)
-            draw.translate((x, y, 0))
-            draw.anchor("default", (0, 0))
-            draw-node(node)
-          },
-        )
+          let (x, y) = node-position(node)
+          draw.translate((x, y, 0))
+          draw.anchor("default", (0, 0))
+          draw-node(node)
+        })
       }
 
       // Render children
@@ -232,7 +241,7 @@
     }
 
     draw.group(name: name, anchor: anchor, {
-      draw.anchor("default", (0,0))
+      draw.anchor("default", (0, 0))
       render(node)
     })
   })
